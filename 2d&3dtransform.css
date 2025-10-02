@@ -1,0 +1,23 @@
+div{
+    height: 200px;
+    width: 300px;
+    background-color: red;
+    position: relative;
+    left: 200px;
+    top: 200px;
+    /* transform: translate(30px,40px); */
+    /* transform: translateX(30px); */
+    /* transform: translateY(40px); */
+    /* transform: scale(2,3);  */
+    /* transform: scaleX(2); */
+    /* transform: scaleY(4); */
+    /* transform: scale(0.5,0.2); */
+    /* transform: rotate(-30deg);  anti clock*/ 
+    /* transform: skew(-40deg); */
+    /* transform: skewX(50deg); */
+    /* transform: skewY(40deg); */
+    /* 3D transformation */
+    /* transform: rotateX(120deg);  */
+    /* transform: rotateY(150deg); */
+    transform: rotateZ(130deg);
+}

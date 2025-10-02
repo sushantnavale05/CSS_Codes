@@ -1,0 +1,16 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    font-size: 15px;
+    font-weight: lighter;
+    font-style: normal;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-transform: none;
+    word-spacing: 10px;
+    line-height: 20px;
+    color: yellow;
+    text-shadow: 3px 4px 1px blue;
+    box-shadow: 3px 5px 13px 7px purple;
+    border-radius: 50%;
+}

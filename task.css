@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+}
+nav{
+    height: 60px;
+    width: 100%;
+    background-color: black;
+    color: wheat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#left-part{
+    width: 20%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+#middle-part{
+    width: 25%;
+
+}
+#right-part{
+    width: 55%;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly ;
+   
+}
+#btn{
+    height: 60px;
+    width: 150px;
+    color: white;
+    background-color: black;
+    border: 1px solid rgb(92, 86, 86);
+}
+#btn1{
+    height: 60px;
+    width: 100px;
+    color: white;
+    background-color: black;
+    border: 1px solid rgba(92, 86, 86, 0.511);
+
+}
+#btn2{
+    height: 30px;
+    border: 1px solid orange;
+    color: orange;
+    background-color: black;
+    width: 120px;
+    border-radius: 5px;
+}
+#btn2:hover{
+    background-color: orange;
+    color: white;
+}
+#down{
+margin-left: 5px;
+}

@@ -1,0 +1,31 @@
+/* body{ 
+    background-color: green;
+}
+#parent{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#child{
+    font-size: 30px;
+}
+@media all ,(max-width:500px){
+    body{
+        background-color: red;
+    }
+}*/
+div{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    text-align: center;
+    background-color: deeppink;
+    display: inline;
+    margin-left: 320px;
+}

@@ -1,0 +1,24 @@
+#cont
+{
+    transition-property: height,width;
+    transition-duration: 5s;
+    animation-name: Sun;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-duration: 10s;
+}
+@keyframes Sun 
+{
+    from
+    {
+        transform: rotate(0deg);
+        height:150px;
+        width: 150px;
+    }
+    to 
+    {
+        transform: rotate(360deg);
+        height: 300px;
+        width: 300px;
+    }
+}

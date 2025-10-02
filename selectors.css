@@ -1,0 +1,55 @@
+/* #para{ 
+    background-color: red;
+}
+.box{
+    background-color: aqua;
+}
+.div{background-color: pink;}*/
+/* p,span,div{ 
+    background-color: blueviolet;
+}*/
+/* div p{
+    background-color: blue;
+} */
+ /* a[target]{ 
+    background-color: aqua;
+ }
+ a[target="_blank"]{
+    background-color:red;
+ }*/
+ p:first-child{
+    background-color: pink;
+ }
+ p:last-child{
+    background-color:red ;
+ }
+ p:nth-child(4){
+    background-color: green;
+ }
+ p:nth-child(2n){
+    background-color: aqua;
+ }
+ p:nth-child(2n-1){
+    background-color: red;
+ }
+ a:visited{
+    color: red;
+ }
+a:link{
+    color: green;
+}
+a:active{
+    color: yellow;
+}
+a:hover{
+    background-color: blue;
+}
+ /* p::first-letter{ 
+    background-color: red;
+ }
+ p::first-line{
+    background-color: aqua;
+ }
+ p::first-letter{
+    font-size: 40px;
+ }*/
